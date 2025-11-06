@@ -1,0 +1,15 @@
+{
+  "name": "dwg_generator_fn",
+  "version": "0.1.0",
+  "description": "Generate DWG/DXF files with PCB shapes",
+  "main": "index.node",
+  "scripts": {
+    "build": "cargo build --release --lib && cp target/release/libdwg_generator_fn.so index.node",
+    "test": "node test.js",
+    "test:svg": "node test-svg.js",
+    "test:all": "node test.js && node test-svg.js"
+  },
+  "keywords": ["dxf", "dwg", "pcb", "cad"],
+  "author": "",
+  "license": "ISC"
+}

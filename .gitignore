@@ -1,0 +1,8 @@
+\#*
+.#*
+*~
+target/
+results/*.dxf
+results/*.zip
+results/*.b64
+!results/.gitkeep
